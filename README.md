@@ -45,4 +45,5 @@ Los rangos de clasificación utilizados son criterios definidos para el funciona
 
 ## Autora
 Yarilys Cabrera Báez
+
 Proyecto académico desarrollado como parte de las actividades formativas del ITLA.
